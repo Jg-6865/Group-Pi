@@ -1,3 +1,6 @@
+// this is an incredible work of engineering. you should be astounded by the 
+// absolute glory of this assignment
+
 void setup() {
   pinMode(8, INPUT);
   pinMode(19, OUTPUT);
