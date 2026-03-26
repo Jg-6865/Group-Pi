@@ -1,3 +1,6 @@
+// this is an incredible work of engineering. you should be astounded by the 
+// absolute glory of this assignment
+
 void setup() {
   pinMode(8, INPUT);
   pinMode(19, OUTPUT);
@@ -24,3 +27,4 @@ void loop() {
 }
 
 // Jonathan Tsang has edited this file with a new comment at the bottom.
+//hello this is Gargi and Jonathan is teaching me how to use github
